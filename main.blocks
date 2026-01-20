@@ -1,1 +1,18 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="LwQ%P4AT0R)7Gc9W}U[z" x="0" y="0"></block></xml>
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="KIND_SpriteKind" id="XL5ig4N}FnYR@0)QF@7U">Player</variable><variable type="KIND_SpriteKind" id="0Bx|+|F0QR?G7!c6UwPz">Projectile</variable><variable type="KIND_SpriteKind" id="/9UJK9,}`]kmH!OC17jO">Food</variable><variable type="KIND_SpriteKind" id="6~rvCbD9aEsam.aGC`?A">Enemy</variable><variable id="m]lG;Ap0Hd6g9wtQgkk=">mySprite</variable><variable id="S!8B{?4fs#PMS{/L[at=">CHICKEN</variable></variables><block type="pxt-on-start" id="LwQ%P4AT0R)7Gc9W}U[z" x="41" y="75"><statement name="HANDLER"><block type="game_show_long_text" id="5$/He(%$_FsZ]pW.R!|0"><field name="layout">DialogLayout.Full</field><value name="str"><shadow type="text" id="ke16A,U*fsL(_x|/,:!-"><field name="TEXT">WARNING!!!!!!!!!!!!!!!! This CROSSY ROAD has nothing in the copying of the original game and no suing us plz me if you do that: :(. This was made for class on ASV, HAVE A NICE GAME :)</field></shadow></value><next><block type="variables_set" id="B2@TCyr!@zp$I0[+odM9"><field name="VAR" id="S!8B{?4fs#PMS{/L[at=">CHICKEN</field><value name="VALUE"><shadow type="math_number" id="sIcc:Ay8#wf$$nKIE;N#"><field name="NUM">0</field></shadow><block type="spritescreate" id="Y9X:7V8+4LWizIQ_;M`q"><value name="img"><shadow type="screen_image_picker" id="iZ3BsyBBDzloz}F!EnKg"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="jD8}QT(;wVN-]wo#)4~]"><field name="MEMBER">Player</field></shadow></value></block></value></block></next></block></statement></block></xml>
